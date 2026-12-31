@@ -27,5 +27,5 @@ Risky workloads are blocked before they run (preventive), and workloads that wer
 
 ## Reproduce
     kind create cluster --config kind-config.yaml
-    kubectl apply -f https://raw.githubusercontent.com/open-policy-agent/gatekeeper/v3.24.0/deploy/gatekeeper.yaml
+    kubectl apply -f https://raw.githubusercontent.com/open-policy-agent/gatekeeper/v3.22.0/deploy/gatekeeper.yaml
     kubectl apply -f policies/
